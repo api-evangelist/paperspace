@@ -72,26 +72,17 @@ Paperspace is a GPU cloud platform for AI, ML, and 3D rendering workloads, acqui
 
 Everything profiled for Paperspace is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/paperspace/](https://apis.io/providers/paperspace/)** — or go straight to one of the APIs or properties below.
 
-### APIs (25)
+### APIs (23)
 
-- [Paperspace Machines API](https://apis.io/apis/paperspace/paperspace-machines-api/) — Programmatically manage Paperspace virtual machines — GPU and CPU compute instances. Covers the machine lifecycle (create, start, stop, restart, delete),…
 - [Paperspace Deployments API](https://apis.io/apis/paperspace/paperspace-deployments-api/) — Container-as-a-service deployments that run user-provided images on Paperspace GPU machines with a managed endpoint, autoscaling, rolling updates, runs,…
 - [Paperspace Projects API](https://apis.io/apis/paperspace/paperspace-projects-api/) — Projects are the top-level organizing container in Paperspace. The Projects API covers project lifecycle, activity feeds, collaborator management,…
-- [Paperspace Datasets API](https://apis.io/apis/paperspace/paperspace-datasets-api/) — Versioned data collections used by Paperspace Gradient notebooks, workflows, and deployments. The Datasets API exposes the dataset lifecycle plus a…
 - [Paperspace Container Registries API](https://apis.io/apis/paperspace/paperspace-container-registries-api/) — Manage container registry credentials used by Paperspace Deployments to pull private images, including a test-connection endpoint that verifies the…
-- [Paperspace Models API](https://apis.io/apis/paperspace/paperspace-models-api/) — Register and manage trained ML models in the Paperspace Gradient model registry. Models can be associated with projects and consumed by Deployments.
-- [Paperspace Activity API](https://apis.io/apis/paperspace/paperspace-activity-api/) — The Activity API from Paperspace — 1 operation(s) for activity.
 - [Paperspace Authentication API](https://apis.io/apis/paperspace/paperspace-authentication-api/) — The Authentication API from Paperspace — 1 operation(s) for authentication.
-- [Paperspace Collaborators API](https://apis.io/apis/paperspace/paperspace-collaborators-api/) — The Collaborators API from Paperspace — 2 operation(s) for collaborators.
 - [Paperspace Custom Templates API](https://apis.io/apis/paperspace/paperspace-custom-templates-api/) — The Custom Templates API from Paperspace — 2 operation(s) for custom templates.
-- [Paperspace Dataset Versions API](https://apis.io/apis/paperspace/paperspace-dataset-versions-api/) — The Dataset Versions API from Paperspace — 2 operation(s) for dataset versions.
-- [Paperspace Machine Access API](https://apis.io/apis/paperspace/paperspace-machine-access-api/) — Team-member access grants on individual machines.
-- [Paperspace Machine Events API](https://apis.io/apis/paperspace/paperspace-machine-events-api/) — Machine-event history stream.
 - [Paperspace Machine Types API](https://apis.io/apis/paperspace/paperspace-machine-types-api/) — Region/availability lookups for machine types.
 - [Paperspace OS Templates API](https://apis.io/apis/paperspace/paperspace-os-templates-api/) — The OS Templates API from Paperspace — 1 operation(s) for os templates.
 - [Paperspace Private Networks API](https://apis.io/apis/paperspace/paperspace-private-networks-api/) — The Private Networks API from Paperspace — 2 operation(s) for private networks.
 - [Paperspace Public IPs API](https://apis.io/apis/paperspace/paperspace-public-ips-api/) — The Public IPs API from Paperspace — 2 operation(s) for public ips.
-- [Paperspace Secrets API](https://apis.io/apis/paperspace/paperspace-secrets-api/) — The Secrets API from Paperspace — 2 operation(s) for secrets.
 - [Paperspace Shared Drives API](https://apis.io/apis/paperspace/paperspace-shared-drives-api/) — The Shared Drives API from Paperspace — 2 operation(s) for shared drives.
 - [Paperspace Snapshots API](https://apis.io/apis/paperspace/paperspace-snapshots-api/) — The Snapshots API from Paperspace — 3 operation(s) for snapshots.
 - [Paperspace Startup Scripts API](https://apis.io/apis/paperspace/paperspace-startup-scripts-api/) — The Startup Scripts API from Paperspace — 4 operation(s) for startup scripts.
@@ -99,6 +90,13 @@ Everything profiled for Paperspace is published on APIs.io rather than in this r
 - [Paperspace Tags API](https://apis.io/apis/paperspace/paperspace-tags-api/) — The Tags API from Paperspace — 1 operation(s) for tags.
 - [Paperspace Team Members API](https://apis.io/apis/paperspace/paperspace-team-members-api/) — The Team Members API from Paperspace — 2 operation(s) for team members.
 - [Paperspace Team Secrets API](https://apis.io/apis/paperspace/paperspace-team-secrets-api/) — The Team Secrets API from Paperspace — 2 operation(s) for team secrets.
+- [Paperspace Dataset API](https://apis.io/apis/paperspace/paperspace-dataset-api/) — The Dataset API from Paperspace, for dataset.
+- [Paperspace Machine API](https://apis.io/apis/paperspace/paperspace-machine-api/) — The Machine API from Paperspace, for machine.
+- [Paperspace Model API](https://apis.io/apis/paperspace/paperspace-model-api/) — The Model API from Paperspace, for model.
+- [Paperspace Storage API](https://apis.io/apis/paperspace/paperspace-storage-api/) — The Storage API from Paperspace, for storage.
+- [Paperspace Teams API](https://apis.io/apis/paperspace/paperspace-teams-api/) — The Teams API from Paperspace, for teams.
+- [Paperspace Users API](https://apis.io/apis/paperspace/paperspace-users-api/) — The Users API from Paperspace, for users.
+- [Paperspace Versions API](https://apis.io/apis/paperspace/paperspace-versions-api/) — The Versions API from Paperspace, for versions.
 
 ### Published properties
 
@@ -110,12 +108,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Paperspace Agentic Access](https://apis.io/agentic-access/paperspace/paperspace-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (34)
 
 The data models the API reads and writes.
 
+- [Accessor](https://apis.io/schemas/paperspace/paperspace-accessor/)
+- [ActivityEvent](https://apis.io/schemas/paperspace/paperspace-activity-event/)
+- [Collaborator](https://apis.io/schemas/paperspace/paperspace-collaborator/)
+- [ContainerRegistry](https://apis.io/schemas/paperspace/paperspace-container-registry/)
+- [ContainerRegistryCreate](https://apis.io/schemas/paperspace/paperspace-container-registry-create/)
+- [CustomTemplate](https://apis.io/schemas/paperspace/paperspace-custom-template/)
+- [Dataset](https://apis.io/schemas/paperspace/paperspace-dataset/)
+- [DatasetCreate](https://apis.io/schemas/paperspace/paperspace-dataset-create/)
+- [DatasetVersion](https://apis.io/schemas/paperspace/paperspace-dataset-version/)
+- [DatasetVersionCreate](https://apis.io/schemas/paperspace/paperspace-dataset-version-create/)
 - [Paperspace Deployment](https://apis.io/schemas/paperspace/paperspace-deployment/)
 - [Paperspace Machine](https://apis.io/schemas/paperspace/paperspace-machine/)
+- [MachineEvent](https://apis.io/schemas/paperspace/paperspace-machine-event/)
+- [MachineEventList](https://apis.io/schemas/paperspace/paperspace-machine-event-list/)
+- [Model](https://apis.io/schemas/paperspace/paperspace-model/)
+- [ModelCreate](https://apis.io/schemas/paperspace/paperspace-model-create/)
+- [OsTemplate](https://apis.io/schemas/paperspace/paperspace-os-template/)
+- [PrivateNetwork](https://apis.io/schemas/paperspace/paperspace-private-network/)
+- [PrivateNetworkCreate](https://apis.io/schemas/paperspace/paperspace-private-network-create/)
+- [Project](https://apis.io/schemas/paperspace/paperspace-project/)
+- [ProjectList](https://apis.io/schemas/paperspace/paperspace-project-list/)
+- [PublicIp](https://apis.io/schemas/paperspace/paperspace-public-ip/)
+- [Secret](https://apis.io/schemas/paperspace/paperspace-secret/)
+- [SecretCreate](https://apis.io/schemas/paperspace/paperspace-secret-create/)
+- [Session](https://apis.io/schemas/paperspace/paperspace-session/)
+- …and 9 more published on APIs.io
 
 #### JSON Structure (1)
 
@@ -173,6 +195,36 @@ Postman and Open Collection request collections.
 - [Paperspace Container Registries Activity Tags API](https://apis.io/collections/paperspace/open-paperspace-tags-api/)
 - …and 29 more published on APIs.io
 
+#### Overlays (25)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Paperspace Activity Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-activity-api-phrasing-overlay/)
+- [Paperspace Authentication Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-authentication-api-phrasing-overlay/)
+- [Paperspace Collaborators Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-collaborators-api-phrasing-overlay/)
+- [Paperspace Container Registries Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-container-registries-api-phrasing-overlay/)
+- [Paperspace Custom Templates Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-custom-templates-api-phrasing-overlay/)
+- [Paperspace Dataset Versions Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-dataset-versions-api-phrasing-overlay/)
+- [Paperspace Datasets Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-datasets-api-phrasing-overlay/)
+- [Paperspace Deployments Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-deployments-api-phrasing-overlay/)
+- [Paperspace Machine Access Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-machine-access-api-phrasing-overlay/)
+- [Paperspace Machine Events Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-machine-events-api-phrasing-overlay/)
+- [Paperspace Machine Types Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-machine-types-api-phrasing-overlay/)
+- [Paperspace Machines Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-machines-api-phrasing-overlay/)
+- [Paperspace Models Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-models-api-phrasing-overlay/)
+- [Paperspace Os Templates Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-os-templates-api-phrasing-overlay/)
+- [Paperspace Private Networks Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-private-networks-api-phrasing-overlay/)
+- [Paperspace Projects Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-projects-api-phrasing-overlay/)
+- [Paperspace Public Ips Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-public-ips-api-phrasing-overlay/)
+- [Paperspace Secrets Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-secrets-api-phrasing-overlay/)
+- [Paperspace Shared Drives Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-shared-drives-api-phrasing-overlay/)
+- [Paperspace Snapshots Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-snapshots-api-phrasing-overlay/)
+- [Paperspace Startup Scripts Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-startup-scripts-api-phrasing-overlay/)
+- [Paperspace Storage Providers Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-storage-providers-api-phrasing-overlay/)
+- [Paperspace Tags Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-tags-api-phrasing-overlay/)
+- [Paperspace Team Members Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-team-members-api-phrasing-overlay/)
+- [Paperspace Team Secrets Api Phrasing Overlay](https://apis.io/overlays/paperspace/paperspace-team-secrets-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -213,9 +265,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.paperspace.com/)
 - [Documentation](https://docs.digitalocean.com/products/paperspace/)
+- [API reference](https://docs.digitalocean.com/llms.txt)
 - [Pricing](https://www.paperspace.com/pricing)
 - [Support](https://www.paperspace.com/contact-sales)
 - [Blog](https://blog.paperspace.com)
+- [Security](https://www.paperspace.com/security)
+- [Compliance](https://www.paperspace.com/security)
 - [Terms of service](https://www.paperspace.com/legal/terms-of-service)
 - [Privacy policy](https://www.paperspace.com/legal/privacy-policy)
 - [GitHub](https://github.com/Paperspace)
@@ -223,16 +278,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 64.2** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 65.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 61.3 |
+| Contract quality | 66.8 |
 | Contract governance | 27.3 |
-| Operational transparency | 50.0 |
+| Operational transparency | 47.6 |
 | Developer ergonomics | 63.1 |
-| Access clarity | 84.2 |
+| Access clarity | 91.5 |
 
 **Agent readiness 23.6** — agent-aware
 
@@ -259,8 +314,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 27.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 21.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/paperspace/](https://apis.io/providers/paperspace/).
 
