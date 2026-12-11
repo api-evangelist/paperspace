@@ -72,7 +72,7 @@ Paperspace is a GPU cloud platform for AI, ML, and 3D rendering workloads, acqui
 
 Everything profiled for Paperspace is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/paperspace/](https://apis.io/providers/paperspace/)** — or go straight to one of the APIs or properties below.
 
-### APIs (23)
+### APIs (20)
 
 - [Paperspace Deployments API](https://apis.io/apis/paperspace/paperspace-deployments-api/) — Container-as-a-service deployments that run user-provided images on Paperspace GPU machines with a managed endpoint, autoscaling, rolling updates, runs,…
 - [Paperspace Projects API](https://apis.io/apis/paperspace/paperspace-projects-api/) — Projects are the top-level organizing container in Paperspace. The Projects API covers project lifecycle, activity feeds, collaborator management,…
@@ -86,10 +86,7 @@ Everything profiled for Paperspace is published on APIs.io rather than in this r
 - [Paperspace Shared Drives API](https://apis.io/apis/paperspace/paperspace-shared-drives-api/) — The Shared Drives API from Paperspace — 2 operation(s) for shared drives.
 - [Paperspace Snapshots API](https://apis.io/apis/paperspace/paperspace-snapshots-api/) — The Snapshots API from Paperspace — 3 operation(s) for snapshots.
 - [Paperspace Startup Scripts API](https://apis.io/apis/paperspace/paperspace-startup-scripts-api/) — The Startup Scripts API from Paperspace — 4 operation(s) for startup scripts.
-- [Paperspace Storage Providers API](https://apis.io/apis/paperspace/paperspace-storage-providers-api/) — The Storage Providers API from Paperspace — 3 operation(s) for storage providers.
 - [Paperspace Tags API](https://apis.io/apis/paperspace/paperspace-tags-api/) — The Tags API from Paperspace — 1 operation(s) for tags.
-- [Paperspace Team Members API](https://apis.io/apis/paperspace/paperspace-team-members-api/) — The Team Members API from Paperspace — 2 operation(s) for team members.
-- [Paperspace Team Secrets API](https://apis.io/apis/paperspace/paperspace-team-secrets-api/) — The Team Secrets API from Paperspace — 2 operation(s) for team secrets.
 - [Paperspace Dataset API](https://apis.io/apis/paperspace/paperspace-dataset-api/) — The Dataset API from Paperspace, for dataset.
 - [Paperspace Machine API](https://apis.io/apis/paperspace/paperspace-machine-api/) — The Machine API from Paperspace, for machine.
 - [Paperspace Model API](https://apis.io/apis/paperspace/paperspace-model-api/) — The Model API from Paperspace, for model.
@@ -267,6 +264,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://docs.digitalocean.com/products/paperspace/)
 - [API reference](https://docs.digitalocean.com/llms.txt)
 - [Pricing](https://www.paperspace.com/pricing)
+- [Sign up](https://cloud.digitalocean.com/v1/oauth/register)
 - [Support](https://www.paperspace.com/contact-sales)
 - [Blog](https://blog.paperspace.com)
 - [Security](https://www.paperspace.com/security)
